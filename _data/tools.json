@@ -4192,5 +4192,13 @@
     "name": "CatSafeCheck Universal Safety Lookup",
     "pricing": "Free",
     "url": "https://catsafecheck.com/tools/universal-lookup"
+  },
+  {
+    "category": "Finance Tools",
+    "description": "2026 Dutch employee gross-to-net salary calculator, with an English and a Dutch (nl) version.",
+    "featured": false,
+    "name": "CalcLabb Netherlands Tax Calculator",
+    "pricing": "Free",
+    "url": "https://calclabb.com/finance/tax-calculator-netherlands"
   }
 ]
